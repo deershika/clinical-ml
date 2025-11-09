@@ -1,0 +1,8 @@
+experiments/*/modules/mlpy/__pycache__
+experiments/*/__pycache__
+!input/.gitkeep
+input/*
+results/
+logs/
+uv.lock
+pyproject.toml
